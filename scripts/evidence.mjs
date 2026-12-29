@@ -58,7 +58,7 @@ function diagram() {
 const files = {
   'traces.json': JSON.stringify(records, null, 2) + '\n',
   'receipts.svg': diagram(),
-  'index.html': renderPage(records).trimEnd() + '\n',
+  'replay.html': renderPage(records).trimEnd() + '\n',
 };
 for (const [name, body] of Object.entries(files)) {
   const path = new URL('../docs/' + name, import.meta.url);

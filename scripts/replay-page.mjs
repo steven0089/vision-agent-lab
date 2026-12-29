@@ -223,7 +223,7 @@ ${join('rule')}
 <main>
   <div class="brand"><svg viewBox="0 0 32 28" aria-hidden="true" fill="currentColor">
     <path d="M0 2h8l8 14 8-14h8L16 28Z"/><path opacity=".55" d="M12 2h8l-4 7Z"/>
-  </svg>VISION Agent Lab<small><a href="https://github.com/steven0089/vision-agent-lab" rel="noreferrer">GitHub 源码 ↗</a></small></div>
+  </svg>VISION Agent Lab<small><a href="https://github.com/steven0089/vision-agent-lab/blob/main/docs/lab.md" rel="noreferrer">实验源码 ↗</a> · <a href="./">幻视桌面版</a></small></div>
   <h1>库存报告验收回放</h1>
   <p>本次记录来自确定性脚本和真实文件读写，未调用实时模型。案例结果不代表模型性能评分。</p>
   <div class="replay" role="group" aria-labelledby="cases-title">

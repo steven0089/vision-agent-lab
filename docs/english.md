@@ -1,86 +1,56 @@
 <p align="center">
   <a href="https://steven0089.github.io/vision-agent-lab/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="../.github/assets/vision-dark.svg">
-      <img src="../.github/assets/vision.svg" width="360" alt="VISION Agent Lab">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/vision-dark.svg">
+      <img src="assets/vision.svg" width="212" alt="VISION">
     </picture>
   </a>
 </p>
 
-<p align="center">An open-source toolkit for replaying AI agent tool calls and verifying the files they produce.</p>
+<p align="center"><strong>VISION is a general-purpose desktop AI agent for Windows.</strong><br>
+Connect your model and ask VISION to research a topic, work with local files, analyze data, or build a small app.</p>
 
 <p align="center">
-  <a href="https://github.com/steven0089/vision-agent-lab/actions/workflows/test.yml"><img src="https://github.com/steven0089/vision-agent-lab/actions/workflows/test.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://github.com/steven0089/vision-agent-lab/releases/latest"><img src="https://img.shields.io/github/v/release/steven0089/vision-agent-lab" alt="Latest release"></a>
-  <a href="../package.json"><img src="https://img.shields.io/badge/Node.js-22%2B-2A7757" alt="Node.js 22+"></a>
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/steven0089/vision-agent-lab" alt="MIT license"></a>
-</p>
-
-<p align="center">
-  <a href="https://steven0089.github.io/vision-agent-lab/"><strong>Interactive demo</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/steven0089/vision-agent-lab/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="live.md">Connect a model</a> &nbsp;·&nbsp;
-  <a href="architecture.md">Architecture</a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.30/VISION-Setup-0.1.30-x64.exe"><strong>Download for Windows x64</strong></a> &nbsp;·&nbsp;
+  <a href="#first-task">First task</a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.30">Release notes and checksum</a> &nbsp;·&nbsp;
   <a href="../README.md">简体中文</a>
 </p>
 
-[![Interactive replay showing a report edited between write and handoff](../.github/assets/replay.png)](https://steven0089.github.io/vision-agent-lab/)
+<p align="center">v0.1.30 · Skip platform sign-in with your own API key · Provider charges may apply</p>
 
-## Quickstart
+[![VISION turning meeting notes into an action list and checking the saved file](assets/workbench.png)](https://steven0089.github.io/vision-agent-lab/#try)
 
-[Open the interactive replay](https://steven0089.github.io/vision-agent-lab/) to inspect each tool call, its result and the final verdict. The viewer is in Chinese.
+*This desktop session used fictional meeting notes and a simulated model. The app read and wrote real files.*
 
-To run the suite locally, use Node.js 22 or later. The default demo needs no dependencies or API key.
+## What can I ask it to do?
 
-```bash
-git clone https://github.com/steven0089/vision-agent-lab.git
-cd vision-agent-lab
-npm run demo
-```
+- **Research** — Compare the latest releases of two projects. Link each change to the official release notes.
+- **Analyze data** — Group refunds by channel across two CSV files. Save rows with missing order IDs separately.
+- **Build something** — Create a keyboard-controlled timer in a single HTML file. Add a full-screen mode and keep both versions.
 
-Expect `8/8 scenarios matched expectations`. Three runs deliver verified files. Five correctly block delivery. The default demo uses scripted model decisions and real file operations. These results describe the host's behavior under controlled conditions.
+Inspect tool activity, stop a task, or search local conversations to pick up where you left off. Open **发现** (Discover) to add MCP tools and Skills.
 
-## What the lab tests
+## First task
 
-VISION Agent Lab isolates a file delivery problem encountered while developing the VISION desktop app. Its model adapter, task rules and file checks are separate, so you can change the model and keep the same acceptance criteria.
+1. [Install VISION](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.30/VISION-Setup-0.1.30-x64.exe). The [sign-in screen](assets/login.png) shows JARVIS in the title bar. Select **自带模型 / API Key** in the top right to skip sign-in.
+2. Go to **设置 → 模型与 API → 添加模型**. Enter the provider URL and API key. Select **获取模型** and choose a model with tool calling, or enter its ID manually. Run **测试模型** to test it, then **保存配置** to save.
+3. Save [meeting.md](https://steven0089.github.io/vision-agent-lab/examples/meeting.md) in a new folder. Click **选择目录** below the message box to select that folder. Send this request.
 
-- **Dependencies.** An optional note can be absent. A report still requires a successful read of its source data.
-- **Recovery.** The model can retry a busy read once. Denied reads stop the task. An uncertain write is never replayed automatically.
-- **Data quality.** The host independently aggregates the input and checks each row. A correct grand total can hide missing groups.
-- **File integrity.** The host reads the file after writing and again at handoff. It checks identity, contents and SHA-256 before releasing a path.
+> Read meeting.md and save a launch checklist to launch-plan.md. Include the owner and deadline of each action. Mark missing details as unconfirmed. List deferred work separately. Leave the original file intact.
 
-## Reproduce a failed handoff
+Open the new file. Did the model leave the release notes unassigned? Compare with the [sample output in Chinese](examples/launch-plan.md). Your model may produce different wording.
 
-```bash
-node src/cli.mjs success
-node src/cli.mjs tamper
-```
+## Data, permissions and updates
 
-Both runs read the input, write a report and receive a final model response. In the second run, the script changes `12` to `13` after the initial readback. The file still has 36 bytes. The final check returns `VERIFICATION_FAILED` and exit code `1`.
+With your own key, credentials and text history are stored locally. Prompts, relevant conversation history, file contents and command output may be sent to the provider you select. Testing a model may incur charges.
 
-[![Observed tool events and host verdicts](receipts.svg)](traces.json)
+You can chat without a workspace. Selecting a folder grants permission to read, write, move and delete files there. Start with copies. Remove access under **会话详情 → 工作区**. Bash commands run with your OS account's permissions and can access the network and files outside the folder. Keep **操作前询问** enabled and review commands.
 
-Each run has its own directory under `.runs/`. A rejected run may leave files on disk. Accept only the artifact returned by a completed run.
+Select **检查更新** to check for updates. Downloads run in the background and you can schedule a restart after your tasks finish. No GitHub token is required. The Windows installer has no Authenticode signature. Compare its SHA-256 with the [official release](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.30).
 
-## Connect a model
+## For developers
 
-Set `LAB_BASE_URL`, `LAB_API_KEY` and `LAB_MODEL` in the process environment. Choose a trusted Chat Completions provider that supports function calling. The live command sends a fixed synthetic sample, messages, tool definitions and results to that provider. Charges may apply.
+This repository hosts the desktop guide and a separate [open-source file delivery lab](lab-en.md). The [MIT license](../LICENSE) covers the lab code. The desktop app ships as a Windows installer. Its full source is currently private.
 
-```bash
-node src/cli.mjs live --send-sample
-```
-
-## Tests and source
-
-```bash
-node --test
-node scripts/evidence.mjs --check
-```
-
-The second command reruns the scenarios and compares the output to the [expected CSV](../examples/expected.csv), [recorded traces](traces.json), diagram and replay page.
-
-[Agent loop](../src/loop.mjs) · [Model adapter](../src/chat.mjs) · [Task rules](../src/task.mjs) · [File store](../src/report.mjs) · [Scenarios](../src/demo.mjs)
-
-This version covers one CSV report and allows one tool call per turn. It assumes a trusted host and output directory. File checks apply at handoff time and provide no operating system sandbox.
-
-[Security](../SECURITY.md) · [MIT license](../LICENSE)
+[Replay the lab scenarios in Chinese](https://steven0089.github.io/vision-agent-lab/replay.html) · [Report an issue](https://github.com/steven0089/vision-agent-lab/issues)

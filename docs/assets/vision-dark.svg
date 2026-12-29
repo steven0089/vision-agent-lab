@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 76" width="268" height="76" fill="none" role="img" aria-label="VISION">
+  <title>VISION</title>
+  <g fill="#edc586">
+    <path d="M4 13h15l15 26 15-26h15L34 63z"/>
+    <path opacity=".58" d="M26.5 13h15L34 26z"/>
+  </g>
+  <g stroke="#f0f6fc">
+    <g stroke-width="7">
+      <path d="M82 19l13 34h2l13-34m9 0v37M155 25c-6-5-21-5-22 3-1 10 23 6 23 17 0 10-17 11-25 4M170 19v37"/>
+      <ellipse cx="198" cy="37.5" rx="15.5" ry="16.4"/>
+      <path d="M226 56V22h2l23 31h2V19"/>
+    </g>
+  </g>
+</svg>

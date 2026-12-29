@@ -28,4 +28,4 @@ node src/cli.mjs live --send-sample
 
 自动化测试用本地 HTTP 服务模拟协议，覆盖完整三次请求和写入后核验。未提供任何外部模型的效果或成本评测。
 
-[返回项目](../README.md)
+[返回验收实验](lab.md) · [幻视桌面版](../README.md)

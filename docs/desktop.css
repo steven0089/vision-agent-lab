@@ -1,0 +1,70 @@
+:root {color-scheme:dark; --fg:#f7f4f0; --muted:#b9bcc5; --accent:#efc789; --line:#2b2c31}
+* {box-sizing:border-box}
+body {margin:0; color:var(--fg); background:radial-gradient(ellipse 47% 510px at 75% 285px,#282321 0%,transparent 99%),#0c0e12; font:16px/1.85 "Segoe UI","Microsoft YaHei",sans-serif}
+.wrap {width:min(88%,1290px); margin:auto}
+a {color:var(--accent); text-underline-offset:.25em; text-decoration-thickness:1px}
+a:hover {color:white}
+header,footer,nav,.row {display:flex; align-items:center; justify-content:space-between}
+header {height:84px}
+nav {gap:clamp(13px,2.4vw,36px); font-size:.92rem}
+nav a {color:#dedee0; text-decoration:none}
+nav a:hover {color:var(--accent)}
+h1,h2,h3,p,figure,ol {margin:0}
+h1,h2,h3 {line-height:1.35; text-wrap:balance}
+h1 {font-size:clamp(3rem,5vw,4.6rem); letter-spacing:-.055em}
+h1 span {color:var(--accent); margin-left:.45em; font-size:.65em; letter-spacing:.065em; font-weight:500}
+h2 {font-size:clamp(1.54rem,2.3vw,2.1rem); letter-spacing:-.03em}
+.hero h2 {font-size:clamp(1.28rem,1.7vw,1.6rem); font-weight:500; margin:.6em 0 .85em}
+h3 {font-size:1.14rem; font-weight:600}
+p,li {color:var(--muted); text-wrap:pretty}
+strong {color:var(--fg); font-weight:600}
+ol {padding:0 0 0 1.45em; margin-top:1.4em}
+li {padding-left:.45em; margin:.85em 0}
+li::marker {color:var(--accent); font-variant-numeric:tabular-nums}
+.hero,.split,.tasks {display:grid; align-items:center; gap:6%; padding:clamp(50px,5.6vw,88px) 0; border-bottom:1px solid var(--line)}
+.hero,.split {grid-template-columns:.89fr 1.25fr}
+.hero {padding-top:clamp(34px,4.8vw,80px); grid-template-columns:.78fr 1.27fr}
+img {display:block; max-width:100%; height:auto}
+.shot {display:block; border-radius:14px; overflow:hidden; border:1px solid #454344; box-shadow:0 16px 45px #0005; cursor:zoom-in}
+.shot:hover {border-color:#9f845f}
+.shot img {width:100%}
+figcaption,.fine {color:#a9aab3; font-size:.83rem; margin-top:14px}
+figcaption {display:flex; align-items:start; gap:10px; justify-content:space-between}
+figcaption a {white-space:nowrap}
+.primary,.outline,button {display:inline-flex; gap:12px; align-items:center; color:#20190e; border-radius:9px; font-weight:600; margin-top:26px; padding:11px 22px; background:var(--accent); text-decoration:none}
+.primary:hover {color:#15100a; background:#ffdda8}
+.outline,button {border:1px solid #69553b; color:var(--accent); background:none}
+button {font:inherit; font-size:.86em; padding:4px 11px; margin:0; cursor:pointer}
+button:hover,.outline:hover {background:#30261a}
+[hidden] {display:none}
+.tasks {align-items:start; grid-template-columns:repeat(3,1fr); padding:43px 0}
+.tasks h3 {color:var(--accent)}
+.tasks p,.split p {margin-top:14px}
+.example {background:#16191f; padding:clamp(21px,3vw,36px); border:1px solid #32363e; border-radius:14px}
+#prompt {color:var(--fg)}
+.help {align-items:start}
+details {padding:1em 0}
+details:first-child {padding-top:4px}
+details+details {border-top:1px solid var(--line)}
+summary {cursor:pointer}
+summary::marker {color:var(--accent)}
+footer {padding:38px 0 46px}
+@media(max-width:930px){
+  .wrap {width:min(90%,720px)}
+  .hero,.split {grid-template-columns:1fr; gap:34px}
+  .hero p {max-width:34em}
+  .tasks {gap:4%}
+}
+@media(max-width:660px){
+  body {font-size:15px}
+  header {height:70px}
+  header img {width:92px}
+  nav,.fine,figcaption {font-size:12px}
+  .tasks {grid-template-columns:1fr; gap:22px}
+  .tasks p {margin-top:6px}
+  .split {padding:38px 0}
+  figcaption,footer {flex-wrap:wrap; gap:5px}
+  .hero {padding-bottom:32px}
+  h1 {font-size:2.8rem}
+  footer {gap:15px}
+}

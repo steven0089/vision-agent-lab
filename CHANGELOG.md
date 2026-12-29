@@ -1,4 +1,6 @@
-# Changelog
+# VISION Agent Lab changelog
+
+For the Windows desktop app, see [VISION desktop releases](https://github.com/steven0089/vision-desktop-releases/releases). The versions below cover the standalone file delivery lab.
 
 ## 0.1.0
 
