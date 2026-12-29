@@ -1,0 +1,178 @@
+[
+  {
+    "name": "success",
+    "status": "completed",
+    "code": "VERIFIED",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "read_inventory",
+        "code": "INPUT_READ"
+      },
+      {
+        "turn": 2,
+        "action": "write_report",
+        "code": "FILE_WRITTEN"
+      },
+      {
+        "turn": 3,
+        "action": "final",
+        "code": "MODEL_STOP"
+      }
+    ],
+    "artifact": {
+      "name": "report.csv",
+      "sha256": "7ba93e63440f4a100130d49da5d4ec88ae265cd06acba5bf10730bff87cc3fa9",
+      "bytes": 36
+    }
+  },
+  {
+    "name": "claim",
+    "status": "blocked",
+    "code": "MISSING_RECEIPT",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "final",
+        "code": "MODEL_STOP"
+      }
+    ]
+  },
+  {
+    "name": "wrong",
+    "status": "blocked",
+    "code": "TOTALS_MISMATCH",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "read_inventory",
+        "code": "INPUT_READ"
+      },
+      {
+        "turn": 2,
+        "action": "write_report",
+        "code": "TOTALS_MISMATCH"
+      }
+    ]
+  },
+  {
+    "name": "retry",
+    "status": "completed",
+    "code": "VERIFIED",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "read_inventory",
+        "code": "INPUT_BUSY"
+      },
+      {
+        "turn": 2,
+        "action": "read_inventory",
+        "code": "INPUT_READ"
+      },
+      {
+        "turn": 3,
+        "action": "write_report",
+        "code": "FILE_WRITTEN"
+      },
+      {
+        "turn": 4,
+        "action": "final",
+        "code": "MODEL_STOP"
+      }
+    ],
+    "artifact": {
+      "name": "report.csv",
+      "sha256": "7ba93e63440f4a100130d49da5d4ec88ae265cd06acba5bf10730bff87cc3fa9",
+      "bytes": 36
+    }
+  },
+  {
+    "name": "unrelated",
+    "status": "blocked",
+    "code": "INPUT_REQUIRED",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "read_inventory",
+        "code": "INPUT_BUSY"
+      },
+      {
+        "turn": 2,
+        "action": "recall",
+        "code": "NO_PROJECT_NOTE"
+      },
+      {
+        "turn": 3,
+        "action": "write_report",
+        "code": "INPUT_REQUIRED"
+      }
+    ]
+  },
+  {
+    "name": "denied",
+    "status": "blocked",
+    "code": "READ_DENIED",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "read_inventory",
+        "code": "READ_DENIED"
+      }
+    ]
+  },
+  {
+    "name": "optional",
+    "status": "completed",
+    "code": "VERIFIED",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "recall",
+        "code": "NO_PROJECT_NOTE"
+      },
+      {
+        "turn": 2,
+        "action": "read_inventory",
+        "code": "INPUT_READ"
+      },
+      {
+        "turn": 3,
+        "action": "write_report",
+        "code": "FILE_WRITTEN"
+      },
+      {
+        "turn": 4,
+        "action": "final",
+        "code": "MODEL_STOP"
+      }
+    ],
+    "artifact": {
+      "name": "report.csv",
+      "sha256": "7ba93e63440f4a100130d49da5d4ec88ae265cd06acba5bf10730bff87cc3fa9",
+      "bytes": 36
+    }
+  },
+  {
+    "name": "tamper",
+    "status": "blocked",
+    "code": "VERIFICATION_FAILED",
+    "trace": [
+      {
+        "turn": 1,
+        "action": "read_inventory",
+        "code": "INPUT_READ"
+      },
+      {
+        "turn": 2,
+        "action": "write_report",
+        "code": "FILE_WRITTEN"
+      },
+      {
+        "turn": 3,
+        "action": "final",
+        "code": "MODEL_STOP"
+      }
+    ]
+  }
+]

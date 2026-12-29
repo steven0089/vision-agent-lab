@@ -1,0 +1,16 @@
+{
+  "name": "vision-agent-lab",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "A runnable experiment in verifying AI agent tool calls and file delivery.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs all",
+    "test": "node --test",
+    "evidence": "node scripts/evidence.mjs"
+  }
+}
