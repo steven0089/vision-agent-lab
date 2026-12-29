@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 514 76" width="514" height="76" fill="none" role="img" aria-label="VISION Agent Lab">
+  <title>VISION Agent Lab</title>
+  <g fill="#79e4c3">
+    <path d="M4 13h15l15 26 15-26h15L34 63z"/>
+    <path opacity=".58" d="M26.5 13h15L34 26z"/>
+  </g>
+  <g stroke="#f0f6fc">
+    <g stroke-width="7">
+      <path d="M82 19l13 34h2l13-34m9 0v37M155 25c-6-5-21-5-22 3-1 10 23 6 23 17 0 10-17 11-25 4M170 19v37"/>
+      <ellipse cx="198" cy="37.5" rx="15.5" ry="16.4"/>
+      <path d="M226 56V22h2l23 31h2V19"/>
+    </g>
+    <g stroke-width="3.7" stroke-linejoin="round">
+      <path d="M277 56l13.5-35 13.5 35m-22.5-11h18"/>
+      <path d="M328 30v26q0 10-11 10-6 0-10-3M328 42c0-16-21-16-21 0s21 16 21 0"/>
+      <path d="M357 50c-2 3-5 5-10 5-15 0-15-24 0-24 7 0 11 5 11 12h-22"/>
+      <path d="M365 30v26m0-15c0-12 18-14 18-2v17M394 23v26q0 8 9 5m-14-22h14"/>
+      <path d="M420 19v35h20m22 2V39c0-10-15-10-19-4m19 7c-5 0-19-2-19 7 0 10 19 7 19-2"/>
+      <path d="M470 18v38m0-13c0-16 21-16 21 0s-21 16-21 0"/>
+    </g>
+  </g>
+</svg>
