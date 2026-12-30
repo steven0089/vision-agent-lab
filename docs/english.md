@@ -11,13 +11,13 @@
 Connect your model and ask VISION to research a topic, work with local files, analyze data, or build a small app.</p>
 
 <p align="center">
-  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.30/VISION-Setup-0.1.30-x64.exe"><strong>Download for Windows x64</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.32/VISION-Setup-0.1.32-x64.exe"><strong>Download for Windows x64</strong></a> &nbsp;·&nbsp;
   <a href="#first-task">First task</a> &nbsp;·&nbsp;
-  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.30">Release notes and checksum</a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.32">Release notes and checksum</a> &nbsp;·&nbsp;
   <a href="../README.md">简体中文</a>
 </p>
 
-<p align="center">v0.1.30 · Skip platform sign-in with your own API key · Provider charges may apply</p>
+<p align="center">v0.1.32 · Start with your own API key · Provider charges may apply</p>
 
 [![VISION turning meeting notes into an action list and checking the saved file](assets/workbench.png)](https://steven0089.github.io/vision-agent-lab/#try)
 
@@ -33,8 +33,8 @@ Inspect tool activity, stop a task, or search local conversations to pick up whe
 
 ## First task
 
-1. [Install VISION](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.30/VISION-Setup-0.1.30-x64.exe). The [sign-in screen](assets/login.png) shows JARVIS in the title bar. Select **自带模型 / API Key** in the top right to skip sign-in.
-2. Go to **设置 → 模型与 API → 添加模型**. Enter the provider URL and API key. Select **获取模型** and choose a model with tool calling, or enter its ID manually. Run **测试模型** to test it, then **保存配置** to save.
+1. [Install VISION](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.32/VISION-Setup-0.1.32-x64.exe). On the [连接幻视 screen](assets/login.png), choose the API type and enter your provider’s endpoint and API key. To use a platform account instead, click **账号登录** at the bottom.
+2. Click **获取模型** and choose a model with tool calling, or enter its ID manually. Use **测试模型** for an optional connection test, then **保存并进入** to open the workspace. You can reuse a saved profile next time.
 3. Save [meeting.md](https://steven0089.github.io/vision-agent-lab/examples/meeting.md) in a new folder. Click **选择目录** below the message box to select that folder. Send this request.
 
 > Read meeting.md and save a launch checklist to launch-plan.md. Include the owner and deadline of each action. Mark missing details as unconfirmed. List deferred work separately. Leave the original file intact.
@@ -47,7 +47,7 @@ With your own key, credentials and text history are stored locally. Prompts, rel
 
 You can chat without a workspace. Selecting a folder grants permission to read, write, move and delete files there. Start with copies. Remove access under **会话详情 → 工作区**. Bash commands run with your OS account's permissions and can access the network and files outside the folder. Keep **操作前询问** enabled and review commands.
 
-Select **检查更新** to check for updates. Downloads run in the background and you can schedule a restart after your tasks finish. No GitHub token is required. The Windows installer has no Authenticode signature. Compare its SHA-256 with the [official release](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.30).
+Select **检查更新** to check for updates. Downloads run in the background and you can schedule a restart after your tasks finish. No GitHub token is required. The Windows installer has no Authenticode signature. Compare its SHA-256 with the [official release](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.32).
 
 ## For developers
 

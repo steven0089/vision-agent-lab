@@ -11,13 +11,13 @@
 接入你自己的模型，用一句话让它查资料、整理文件、分析数据，或写一个能打开的小应用。</p>
 
 <p align="center">
-  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.30/VISION-Setup-0.1.30-x64.exe"><strong>下载 Windows x64 版</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.32/VISION-Setup-0.1.32-x64.exe"><strong>下载 Windows x64 版</strong></a> &nbsp;·&nbsp;
   <a href="https://steven0089.github.io/vision-agent-lab/#try">试一个任务</a> &nbsp;·&nbsp;
-  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.30">版本说明与校验</a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.32">版本说明与校验</a> &nbsp;·&nbsp;
   <a href="docs/english.md">English</a>
 </p>
 
-<p align="center">v0.1.30 · 自带 API Key 可跳过平台登录 · 模型用量由服务商计费</p>
+<p align="center">v0.1.32 · 直接使用自己的 API Key，无需注册 · 模型用量由服务商计费</p>
 
 [![幻视桌面版将会议记录整理成行动清单，标出待确认事项并回读交付文件](docs/assets/workbench.png)](https://steven0089.github.io/vision-agent-lab/#try)
 
@@ -36,8 +36,8 @@
 
 ## 快速开始
 
-1. [下载安装程序](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.30/VISION-Setup-0.1.30-x64.exe)。启动后，在登录页右上角点 **自带模型 / API Key**，无需注册幻视账号。
-2. 进入 **设置 → 模型与 API → 添加模型**，填写服务商的接口地址和 API Key。点 **获取模型**，选择支持工具调用的模型，也可以手填模型 ID。点 **测试模型**，成功后 **保存配置**。
+1. [下载安装程序](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.32/VISION-Setup-0.1.32-x64.exe)。首次启动会看到 **连接幻视**。选择 API 类型，填写服务商提供的接口地址和 API Key。
+2. 点击 **获取模型**，选择支持工具调用的模型，或手动填写模型 ID。需要确认连接时点 **测试模型**，再点 **保存并进入**。测试可能产生费用，保存不会自动测试。
 3. [下载练习文件并复制任务](https://steven0089.github.io/vision-agent-lab/#try)。把 `meeting.md` 单独放入一个新文件夹，在输入框下方点 **选择目录**，选中这个文件夹，发送下面这段话。
 
 > 读取 meeting.md，把这次上线前要做的事整理成行动清单，列出负责人和截止时间。没定的写“待确认”，延期的单独注明。把结果保存为 launch-plan.md，保留原文件。
@@ -45,11 +45,11 @@
 打开文件夹，看看新文件里有没有把发布说明的负责人留为“待确认”。可以对照[示例结果](docs/examples/launch-plan.md)。不同模型的输出会有差异。
 
 <details>
-<summary>找不到自带模型入口？查看启动界面</summary>
+<summary>查看启动界面和账号登录入口</summary>
 
-![登录页右上角的自带模型入口，位于检查更新和设置之间](docs/assets/login.png)
+![连接幻视首屏，直接配置 API，账号登录位于卡片底部](docs/assets/login.png)
 
-窗口左上角会显示 JARVIS。点击右上角的 **自带模型 / API Key** 即可进入幻视工作台。
+下次打开时，在 **本机配置** 中选择已保存的模型，点击 **进入幻视**。如需使用平台账号，点卡片底部的 **账号登录**。
 
 </details>
 
@@ -57,7 +57,7 @@
 
 - **数据发送到哪里？** API Key 和文字会话保存在本机。提问、相关对话、工具读到的内容和命令输出可能发给你选择的模型服务。测试模型也可能产生费用。
 - **哪些操作需要授权？** 聊天无需选择目录。选择目录即允许读写、移动和删除其中的文件，首次体验建议使用副本。在 **会话详情 → 工作区** 可移除目录。Bash 命令以当前用户权限运行，可访问目录外文件和网络。请保留默认的 **操作前询问** 并检查命令。
-- **如何更新？** 点击 **检查更新**。客户端可在后台下载，等任务结束再重启安装。下载和更新均无需 GitHub 令牌。当前安装程序尚无 Windows 代码签名，请核对[官方发布页的 SHA-256](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.30)。
+- **如何更新？** 点击 **检查更新**。客户端可在后台下载，等任务结束再重启安装。下载和更新均无需 GitHub 令牌。当前安装程序尚无 Windows 代码签名，请核对[官方发布页的 SHA-256](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.32)。
 
 ## 开发者入口
 
