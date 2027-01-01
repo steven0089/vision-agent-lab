@@ -11,13 +11,13 @@
 接入你自己的模型，用一句话让它查资料、整理文件、分析数据，或写一个能打开的小应用。</p>
 
 <p align="center">
-  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.34/VISION-Setup-0.1.34-x64.exe"><strong>下载 Windows x64 版</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.40/VISION-Setup-0.1.40-x64.exe"><strong>下载 Windows x64 版</strong></a> &nbsp;·&nbsp;
   <a href="https://steven0089.github.io/vision-agent-lab/#try">试一个任务</a> &nbsp;·&nbsp;
-  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.34">版本说明与校验</a> &nbsp;·&nbsp;
+  <a href="https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.40">版本说明与校验</a> &nbsp;·&nbsp;
   <a href="docs/english.md">English</a>
 </p>
 
-<p align="center">v0.1.34 · 直接使用自己的 API Key，无需注册 · 模型用量由服务商计费</p>
+<p align="center">v0.1.40 · 直接使用自己的 API Key，无需注册 · 模型用量由服务商计费</p>
 
 [![幻视桌面版将会议记录整理成行动清单，标出待确认事项并回读交付文件](docs/assets/workbench.png)](https://steven0089.github.io/vision-agent-lab/#try)
 
@@ -36,7 +36,7 @@
 
 ## 快速开始
 
-1. [下载安装程序](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.34/VISION-Setup-0.1.34-x64.exe)。首次启动会看到 **连接幻视**。选择 API 类型，填写服务商提供的接口地址和 API Key。
+1. [下载安装程序](https://github.com/steven0089/vision-desktop-releases/releases/download/v0.1.40/VISION-Setup-0.1.40-x64.exe)。首次启动会看到 **连接幻视**。选择 API 类型，填写服务商提供的接口地址和 API Key。
 2. 点击 **获取模型**，选择支持工具调用的模型，或手动填写模型 ID。需要确认连接时点 **测试模型**，再点 **保存并进入**。测试可能产生费用，保存不会自动测试。
 3. [下载练习文件并复制任务](https://steven0089.github.io/vision-agent-lab/#try)。把 `meeting.md` 单独放入一个新文件夹，在输入框下方点 **选择目录**，选中这个文件夹，发送下面这段话。
 
@@ -58,7 +58,13 @@
 - **长回答会怎样？** 自动处理输出额度，无需配置 Token 上限。达到服务端上限时会保留已生成的正文，可点 **继续回答** 接着写。续写会产生新的模型请求并沿用原任务剩余预算，只能回读当前对话，不会重跑文件操作或命令。
 - **数据发送到哪里？** API Key 和文字会话保存在本机。提问、相关对话、工具读到的内容和命令输出可能发给你选择的模型服务。测试模型也可能产生费用。
 - **哪些操作需要授权？** 聊天无需选择目录。选择目录即允许读写、移动和删除其中的文件，首次体验建议使用副本。在 **会话详情 → 工作区** 可移除目录。Bash 命令以当前用户权限运行，可访问目录外文件和网络。请保留默认的 **操作前询问** 并检查命令。
-- **如何更新？** 点击 **检查更新**。客户端可在后台下载，等任务结束再重启安装。下载和更新均无需 GitHub 令牌。当前安装程序尚无 Windows 代码签名，请核对[官方发布页的 SHA-256](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.34)。
+- **如何更新？** 点击 **检查更新**。客户端可在后台下载，等任务结束再重启安装。下载和更新均无需 GitHub 令牌。当前安装程序尚无 Windows 代码签名，请核对[官方发布页的 SHA-256](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.40)。
+
+## 记忆与知识库
+
+在「设置 → 能力与资源 → 记忆 → 知识库工作台」查看主题页面、目录、经验和来源。已授权的记忆可以跨本机会话和模型配置复用；规则更正与遗忘会更新可召回内容。短期 48 小时、中期 30 天，长期保留至更正或遗忘。
+
+自动整理可能使用当前模型并产生费用，可在记忆页暂停。记忆仍加密保存在本机；来源视图不等于完整聊天归档，也不会恢复文件或工具权限。新版页面哈希不能由旧版客户端直接读取，回退限制见[0.1.40 说明](https://github.com/steven0089/vision-desktop-releases/releases/tag/v0.1.40)。
 
 ## 开发者入口
 
